@@ -1,8 +1,7 @@
 from typing import Optional
 
-from pydantic import BaseModel
-
 from core.magic_numbers import DEFAULTS
+from pydantic import BaseModel
 from schemas.annotations.dice import (
     DiceAmount,
     DiceResult,

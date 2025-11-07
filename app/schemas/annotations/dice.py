@@ -1,10 +1,9 @@
 from typing import Annotated, List
 
-from fastapi import Query
-from pydantic import Field
-
 from core.magic_numbers import EXAMPLES, RESTRICTIONS
 from core.magic_strings import ANNOTATIONS
+from fastapi import Query
+from pydantic import Field
 
 # Аннотации
 DiceAmount = Annotated[

@@ -1,6 +1,5 @@
-from fastapi import APIRouter
-
 from core.magic_numbers import DEFAULTS
+from fastapi import APIRouter
 from schemas.annotations.dice import AmountParam, ModifierParam, SidesParam
 from schemas.dice import DiceRollResponse, StatsStringResponse
 from services.dice.dice import roll_once, stats_to_string

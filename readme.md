@@ -25,9 +25,15 @@
 
 
 ## Запуск FastAPI:
+```bash
+cd app
+uvicorn main:app --reload
+```
+
+## Запуск тестов:
 из корня проекта:
 ```bash
-uvicorn main:app --reload
+python -m pytest -v
 ```
 
 ## Продолжение следует...
