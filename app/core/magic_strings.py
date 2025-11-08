@@ -10,6 +10,7 @@ ANNOTATIONS: dict = {
 }
 
 BASE_TEXTS: dict = {
+    "api_is_ok": "API работает",
     "app_title": "Capybalrog D&D API",
     "app_version": "0.0.1",
     "app_description": "Бот для игры в D&D",
