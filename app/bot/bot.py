@@ -4,10 +4,9 @@ import os
 import sys
 
 from dotenv import load_dotenv
+from exceptions import MissingEnvVariableError, WrongApiAnswerError
 from telebot.async_telebot import AsyncTeleBot
 from telebot.asyncio_storage import StateStorageBase
-
-from exceptions import MissingEnvVariableError, WrongApiAnswerError
 
 load_dotenv()
 

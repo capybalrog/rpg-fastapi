@@ -30,6 +30,7 @@ async def root():
         "author": BASE_TEXTS["author"],
     }
 
+
 @app.get("/api/v1")
 async def api_v1():
     """Проверка работоспособности API (телеграм бот)."""

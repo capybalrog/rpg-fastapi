@@ -24,3 +24,5 @@ ERRORS: dict = {
     "dice_invalid": "Неверные параметры броска.",
     "dice_roll_error": "Произошло что-то непонятное...",
 }
+
+OTHER: dict = {"duck": "кря"}
