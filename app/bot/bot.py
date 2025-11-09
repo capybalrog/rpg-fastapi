@@ -41,16 +41,23 @@ async def check_env():
 async def check_api():
     """Проверка работоспособности API."""
     import aiohttp
+    import asyncio
 
-    try:
-        async with aiohttp.ClientSession() as session:
-            async with session.get(f"{API_URL}", timeout=5) as response:
-                if response.status == 200:
-                    logger.info("API работает.")
-                else:
-                    raise WrongApiAnswerError("API не работает.")
-    except Exception:
-        raise WrongApiAnswerError("API недоступен.")
+    for attempt in range(5):  # 5 попыток
+        try:
+            async with aiohttp.ClientSession() as session:
+                async with session.get(f"{API_URL}", timeout=5) as response:
+                    if response.status == 200:
+                        logger.info("API работает.")
+                        return
+                    else:
+                        logger.warning(f"API вернул статус {response.status}, попытка {attempt + 1}")
+        except Exception as e:
+            logger.warning(f"Попытка {attempt + 1} не удалась: {e}")
+            if attempt < 4:
+                await asyncio.sleep(5)
+
+    raise WrongApiAnswerError("API недоступен после 5 попыток.")
 
 
 async def main():

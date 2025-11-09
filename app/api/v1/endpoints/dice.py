@@ -1,8 +1,8 @@
-from core.magic_numbers import DEFAULTS
+from app.core.magic_numbers import DEFAULTS
 from fastapi import APIRouter
-from schemas.annotations.dice import AmountParam, ModifierParam, SidesParam
-from schemas.dice import DiceRollResponse, StatsStringResponse
-from services.dice.dice import roll_once, stats_to_string
+from app.schemas.annotations.dice import AmountParam, ModifierParam, SidesParam
+from app.schemas.dice import DiceRollResponse, StatsStringResponse
+from app.services.dice.dice import roll_once, stats_to_string
 
 router = APIRouter(tags=["dice"])
 

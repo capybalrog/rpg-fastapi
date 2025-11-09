@@ -1,4 +1,4 @@
-from models.base_models.base import Base
+from app.models.base_models.base import Base
 from sqlalchemy import Column, Integer, String, Text
 from sqlalchemy.dialects.postgresql import JSONB
 from sqlalchemy.orm import relationship

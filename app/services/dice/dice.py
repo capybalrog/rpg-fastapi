@@ -1,7 +1,7 @@
 import random
 from typing import Annotated
 
-from schemas.annotations.dice import (
+from app.schemas.annotations.dice import (
     DiceAmount,
     DiceSides,
     RollModifier,

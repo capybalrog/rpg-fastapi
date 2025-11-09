@@ -1,7 +1,7 @@
 from typing import Annotated, List
 
-from core.magic_numbers import EXAMPLES, RESTRICTIONS
-from core.magic_strings import ANNOTATIONS
+from app.core.magic_numbers import EXAMPLES, RESTRICTIONS
+from app.core.magic_strings import ANNOTATIONS
 from fastapi import Query
 from pydantic import Field
 

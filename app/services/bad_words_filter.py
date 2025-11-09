@@ -1,7 +1,7 @@
 import re
 
-from core.bad_patterns import BAD_PATTERNS
-from core.magic_strings import OTHER
+from app.core.bad_patterns import BAD_PATTERNS
+from app.core.magic_strings import OTHER
 
 
 class BadWordFilter:

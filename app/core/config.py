@@ -1,6 +1,6 @@
 import os
 
-from core.magic_strings import BASE_TEXTS
+from app.core.magic_strings import BASE_TEXTS
 from dotenv import load_dotenv
 
 load_dotenv()

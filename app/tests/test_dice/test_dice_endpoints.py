@@ -1,6 +1,6 @@
 from unittest.mock import patch
 
-from core.magic_numbers import DEFAULTS
+from app.core.magic_numbers import DEFAULTS
 
 
 class TestRollDiceEndpoint:

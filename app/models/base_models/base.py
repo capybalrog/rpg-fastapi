@@ -1,4 +1,4 @@
-from services.bad_words_filter import replace_bad_words
+from app.services.bad_words_filter import replace_bad_words
 from sqlalchemy import Column, DateTime, Integer, String
 from sqlalchemy.ext.declarative import declarative_base
 from sqlalchemy.sql import func

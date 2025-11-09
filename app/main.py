@@ -1,6 +1,6 @@
 import fastapi_swagger_dark as fsd
-from api.v1.endpoints import characters, dice
-from core.magic_strings import BASE_TEXTS
+from app.api.v1.endpoints import characters, dice
+from app.core.magic_strings import BASE_TEXTS
 from fastapi import APIRouter, FastAPI
 
 app = FastAPI(
